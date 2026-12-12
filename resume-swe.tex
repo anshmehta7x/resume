@@ -1,0 +1,133 @@
+\input{style}
+
+\begin{document}
+
+    \begin{header}
+        \fontsize{25 pt}{25 pt}\selectfont Ansh Mehta
+
+        \vspace{5 pt}
+
+        \normalsize
+        \mbox{Bengaluru, Karnataka}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\href{mailto:anshkapilmehta@gmail.com}{anshkapilmehta@gmail.com}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\href{tel:+91-9930519079}{9930519079}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\href{https://www.linkedin.com/in/anshmehta/}{linkedin.com/in/anshmehta}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\href{https://github.com/anshmehta7x}{github.com/anshmehta7x}}%
+    \end{header}
+
+    \vspace{5 pt - 0.3 cm}
+
+    \section{Education}
+
+        \begin{twocolentry}{
+            Sep 2022 -- Jul 2026
+        }
+            \textbf{Vellore Institute of Technology}, B.Tech in Computer Science and Engineering
+        \end{twocolentry}
+
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item GPA: 9.10/10 \quad $\cdot$ \quad Technical Head, IEEE Computer Society (VIT chapter)
+            \end{highlights}
+        \end{onecolentry}
+
+\section{Technical Skills}
+
+\textbf{Languages:} Java, Python, TypeScript, Rust, C++, SQL \\
+
+\textbf{Backend:} Spring Boot, FastAPI, NestJS, Node.js, microservices, distributed systems, SSO (OIDC/JWT) \\
+
+\textbf{Cloud \& Infra:} AWS (Lambda, SQS, DynamoDB, CDK), Azure, Kubernetes, Argo CD (GitOps), Docker, IaC \\
+
+\textbf{Data \& Frontend:} PostgreSQL, MongoDB, React, Next.js \\
+
+\textbf{AI:} AI agents, MCP, RAG, agent evaluations, Pydantic AI, LangGraph, AWS Bedrock AgentCore
+
+    \section{Experience}
+    \begin{twocolentry}{Oct 2026 -- Present}
+    \textbf{Software Engineer}, Linde -- Bengaluru
+    \end{twocolentry}
+    \vspace{0.10 cm}
+    \begin{onecolentry}
+    \begin{highlights}
+    \item Migrated application authentication to centralized SSO (OIDC/JWT) across FastAPI and React services, with role definitions managed as code and deployed to Kubernetes via Argo CD (GitOps).
+    \item Developed features for a Rust microservice platform that runs computer-vision models on large image sets.
+    \item Rebuilt the backend of an internal assistant service with model routing and per-chat token and cost tracking; refactored services into a layered architecture with a one-command Docker Compose dev stack.
+    \end{highlights}
+    \vspace{0.10 cm}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Aug 2026 -- Sep 2026}
+    \textbf{Software Engineer Intern}, ClearFeed (B2B SaaS startup) -- Bengaluru
+    \end{twocolentry}
+    \vspace{0.10 cm}
+    \begin{onecolentry}
+    \begin{highlights}
+    \item Delivered 40+ tickets in two months across the backend, frontend and infrastructure of a production NestJS, Next.js and PostgreSQL platform on AWS.
+    \item Hardened third-party integrations (ClickUp, HubSpot, Freshdesk, Zendesk, Intercom) with retries, timeouts and structured error handling.
+    \item Improved Slack event-processing reliability through idempotent ticket creation and SQS tuning via infrastructure as code; shipped new public API endpoints.
+    \end{highlights}
+    \vspace{0.10 cm}
+    \end{onecolentry}
+
+    \begin{twocolentry}{Jan 2026 -- Jun 2026}
+    \textbf{Software Development Engineer Intern}, Amazon (Amazon Pay UPI) -- Bengaluru
+    \end{twocolentry}
+    \vspace{0.10 cm}
+    \begin{onecolentry}
+    \begin{highlights}
+    \item Built event-driven serverless services on AWS (Lambda, Bedrock AgentCore) that diagnose failed UPI payments and registrations across teams, reducing investigation time from 10 minutes to 30 seconds.
+    \item Developed Java and Python Lambda services that query siloed data sources (Kibana, DynamoDB, CloudWatch) without moving sensitive data, at 98\% precision.
+    \item Built a reusable infrastructure-as-code library (AWS CDK) for provisioning knowledge bases, memory and data connectors, reducing new service onboarding effort by 90\%.
+    \end{highlights}
+    \vspace{0.10 cm}
+    \end{onecolentry}
+
+\section{Projects}
+
+\begin{twocolentry}{\href{https://anshmehta7x.github.io/animatrix}{Website}}
+    \textbf{animatrix}
+\end{twocolentry}
+\vspace{0.10 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Built an open-source Linux userspace driver stack for a laptop LED lid display in TypeScript: one systemd daemon owns the USB HID device and serves a tray app, CLI and library over D-Bus.
+        \item Renders images, video, clocks and a live music visualiser at 30 fps, close to the USB link's measured limit.
+    \end{highlights}
+\end{onecolentry}
+\vspace{0.15 cm}
+
+\begin{twocolentry}{\href{https://github.com/anshmehta7x/personal-vault}{GitHub}}
+    \textbf{Locker}
+\end{twocolentry}
+\vspace{0.10 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Built a zero-knowledge vault for records and documents: an Argon2id-derived key wraps an AES-256-GCM vault key in the browser, so the server only ever sees ciphertext.
+        \item Passwordless sign-in with WebAuthn passkeys and FIDO2 keys, built on Next.js and PostgreSQL.
+    \end{highlights}
+\end{onecolentry}
+\vspace{0.15 cm}
+
+\section{Achievements}
+
+    \begin{onecolentry}
+        \begin{highlights}
+            \item 1st at VIT Central Hackathon (\textbf{ScriptSync}), 2nd at Code4Change (\textbf{ForReal}), 3rd at DevJams (\textbf{StoryScape}).
+        \end{highlights}
+    \end{onecolentry}
+
+\end{document}
